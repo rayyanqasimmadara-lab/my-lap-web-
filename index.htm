@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="description" content="...">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elegant Laptop</title>
+    <link rel="stylesheet" href="style (2).css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>ElegantBook Laptop – Ultra Slim, Powerful & Stylish Performance</h1>
+            <p>Experience speed, power, and style with the all-new ElegantBook laptop designed for modern professionals.</p>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+            <div class="hero-text">
+                <h2>Ultra Slim. Ultra Powerful.</h2>
+                <p>Meet the next generation of laptops – where design meets performance.</p>
+                <a href="#contact" class="btn">Buy Now</a>
+            </div>
+            <img src="Elegant slim laptop showcasing modern design and powerful performance" alt="Laptop">
+        </div>
+    </header>
+
+    <section id="features">
+        <h2>Why Choose ElegantBook?</h2>
+        <div class="features-container">
+            <div class="feature-card">
+                <h3>Lightweight</h3>
+                <p>Weighs only 1.2kg – take it anywhere with ease.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Powerful</h3>
+                <p>Intel i7 13th Gen, 16GB RAM, 1TB SSD for smooth performance.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Battery Life</h3>
+                <p>Up to 15 hours on a single charge.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            <img src="/pexels-morningtrain-18105.jpg" alt="Person working on a sleek laptop in a bright modern workspace">
+            <img src="/pexels-natri-129208.jpg" alt="Open laptop on a desk with stylish accessories and soft lighting">
+            <img src="/pexels-pixabay-459653.jpg" alt="Close-up of laptop keyboard and screen displaying vibrant colors">
+        </div>
+
+        <div class="toggle-container">
+            <button id="darkToggle">🌙 Toggle Dark Mode</button>
+        </div>
+
+
+        <script>
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in-view');
+                    }
+                });
+            });
+
+            document.querySelectorAll('.feature-card, .gallery-grid img').forEach(el => {
+                observer.observe(el);
+            });
+
+
+            const toggleBtn = document.getElementById('darkToggle');
+            toggleBtn.addEventListener('click', () => {
+                document.body.classList.toggle('dark-mode');
+            });
+        </script>
+        </script>
+    </section>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: rayyanqasimmadara@gmail.com | Phone: +92 21-2213064</p>
+        <p>&copy; by Rayyan Qasim, 2025 ElegantBook Inc.</p>
+    </footer>
+</body>
+
+</html>
